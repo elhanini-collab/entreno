@@ -1,4 +1,4 @@
-// routine.js — generado desde rutina_app.json v3.2 (2026-10-19)
+// routine.js — generado desde rutina_app.json v3.2 (2026-10-19) · con apto_hernia
 
 export const DUMBBELL_CAP_KG = 18;
 
@@ -48,6 +48,11 @@ export const DAYS = [
     "prioridad": "principal",
     "fatiga": "media",
     "etiquetas": [],
+    "hernia": {
+     "estado": "apto",
+     "etiqueta": "Apto hernia",
+     "motivo": "Tumbado y peso moderado; respira controlando, sin aguantar el aire."
+    },
     "calienta": true,
     "calientaTxt": "1-2 series de aproximación al 50-60% antes de las efectivas.",
     "pasos": [
@@ -105,6 +110,11 @@ export const DAYS = [
      "prioridad": "principal",
      "fatiga": "media",
      "etiquetas": [],
+     "hernia": {
+      "estado": "apto",
+      "etiqueta": "Apto hernia",
+      "motivo": "Peso corporal; core firme sin pujar."
+     },
      "calienta": true,
      "calientaTxt": "1-2 series de aproximación al 50-60% antes de las efectivas.",
      "pasos": [
@@ -164,6 +174,11 @@ export const DAYS = [
     "prioridad": "principal",
     "fatiga": "media",
     "etiquetas": [],
+    "hernia": {
+     "estado": "apto",
+     "etiqueta": "Apto hernia",
+     "motivo": "Apoyado en el banco, tronco neutro; baja presión."
+    },
     "calienta": true,
     "calientaTxt": "1-2 series de aproximación al 50-60% antes de las efectivas.",
     "pasos": [
@@ -219,6 +234,11 @@ export const DAYS = [
      "prioridad": "principal",
      "fatiga": "media",
      "etiquetas": [],
+     "hernia": {
+      "estado": "apto",
+      "etiqueta": "Apto hernia",
+      "motivo": "Peso moderado; espalda neutra y exhala al tirar."
+     },
      "calienta": true,
      "calientaTxt": "1-2 series de aproximación al 50-60% antes de las efectivas.",
      "pasos": [
@@ -272,6 +292,11 @@ export const DAYS = [
     "prioridad": "principal",
     "fatiga": "media",
     "etiquetas": [],
+    "hernia": {
+     "estado": "precaucion",
+     "etiqueta": "Apto con precaución",
+     "motivo": "Empuje por encima de la cabeza: sube la presión. Exhala al subir y baja el peso si notas algo."
+    },
     "calienta": true,
     "calientaTxt": "1-2 series de aproximación al 50-60% antes de las efectivas.",
     "pasos": [
@@ -323,6 +348,11 @@ export const DAYS = [
      "prioridad": "principal",
      "fatiga": "media",
      "etiquetas": [],
+     "hernia": {
+      "estado": "precaucion",
+      "etiqueta": "Apto con precaución",
+      "motivo": "Press por encima de la cabeza; controla la respiración."
+     },
      "calienta": true,
      "calientaTxt": "1-2 series de aproximación al 50-60% antes de las efectivas.",
      "pasos": [
@@ -376,6 +406,11 @@ export const DAYS = [
     "prioridad": "accesorio",
     "fatiga": "baja",
     "etiquetas": [],
+    "hernia": {
+     "estado": "apto",
+     "etiqueta": "Apto hernia",
+     "motivo": "Aislamiento tumbado; baja presión abdominal."
+    },
     "calienta": false,
     "calientaTxt": "Opcional: 1 serie ligera para notar el músculo.",
     "pasos": [
@@ -427,6 +462,11 @@ export const DAYS = [
      "prioridad": "accesorio",
      "fatiga": "baja",
      "etiquetas": [],
+     "hernia": {
+      "estado": "apto",
+      "etiqueta": "Apto hernia",
+      "motivo": "Aislamiento tumbado; baja presión abdominal."
+     },
      "calienta": false,
      "calientaTxt": "Opcional: 1 serie ligera para notar el músculo.",
      "pasos": [
@@ -480,6 +520,11 @@ export const DAYS = [
     "prioridad": "accesorio",
     "fatiga": "baja",
     "etiquetas": [],
+    "hernia": {
+     "estado": "apto",
+     "etiqueta": "Apto hernia",
+     "motivo": "Aislamiento; sin balanceo ni apnea."
+    },
     "calienta": false,
     "calientaTxt": "Opcional: 1 serie ligera para notar el músculo.",
     "pasos": [
@@ -531,6 +576,11 @@ export const DAYS = [
      "prioridad": "accesorio",
      "fatiga": "baja",
      "etiquetas": [],
+     "hernia": {
+      "estado": "apto",
+      "etiqueta": "Apto hernia",
+      "motivo": "Aislamiento sentado; muy bajo riesgo."
+     },
      "calienta": false,
      "calientaTxt": "Opcional: 1 serie ligera para notar el músculo.",
      "pasos": [
@@ -579,6 +629,11 @@ export const DAYS = [
     "prioridad": "accesorio",
     "fatiga": "baja",
     "etiquetas": [],
+    "hernia": {
+     "estado": "apto",
+     "etiqueta": "Apto hernia",
+     "motivo": "Peso moderado; exhala al extender."
+    },
     "calienta": false,
     "calientaTxt": "Opcional: 1 serie ligera para notar el músculo.",
     "pasos": [
@@ -624,6 +679,11 @@ export const DAYS = [
      "prioridad": "accesorio",
      "fatiga": "baja",
      "etiquetas": [],
+     "hernia": {
+      "estado": "apto",
+      "etiqueta": "Apto hernia",
+      "motivo": "Aislamiento ligero; bajo riesgo."
+     },
      "calienta": false,
      "calientaTxt": "Opcional: 1 serie ligera para notar el músculo.",
      "pasos": [
@@ -680,6 +740,11 @@ export const DAYS = [
     "prioridad": "accesorio",
     "fatiga": "baja",
     "etiquetas": [],
+    "hernia": {
+     "estado": "apto",
+     "etiqueta": "Apto hernia",
+     "motivo": "Ligero e inclinado; baja presión."
+    },
     "calienta": false,
     "calientaTxt": "Opcional: 1 serie ligera para notar el músculo.",
     "pasos": [
@@ -733,6 +798,11 @@ export const DAYS = [
      "prioridad": "accesorio",
      "fatiga": "baja",
      "etiquetas": [],
+     "hernia": {
+      "estado": "apto",
+      "etiqueta": "Apto hernia",
+      "motivo": "Tracción ligera con banda; bajo riesgo."
+     },
      "calienta": false,
      "calientaTxt": "Opcional: 1 serie ligera para notar el músculo.",
      "pasos": [
@@ -802,6 +872,11 @@ export const DAYS = [
     "prioridad": "principal",
     "fatiga": "alta",
     "etiquetas": [],
+    "hernia": {
+     "estado": "precaucion",
+     "etiqueta": "Apto con precaución",
+     "motivo": "Carga axial al pecho; exhala al subir, nunca aguantes el aire."
+    },
     "calienta": true,
     "calientaTxt": "1-2 series de aproximación al 50-60% antes de las efectivas.",
     "pasos": [
@@ -856,6 +931,11 @@ export const DAYS = [
      "prioridad": "principal",
      "fatiga": "alta",
      "etiquetas": [],
+     "hernia": {
+      "estado": "precaucion",
+      "etiqueta": "Apto con precaución",
+      "motivo": "Carga moderada; respiración controlada."
+     },
      "calienta": true,
      "calientaTxt": "1-2 series de aproximación al 50-60% antes de las efectivas.",
      "pasos": [
@@ -912,6 +992,11 @@ export const DAYS = [
     "prioridad": "principal",
     "fatiga": "alta",
     "etiquetas": [],
+    "hernia": {
+     "estado": "no_apto",
+     "etiqueta": "No apto",
+     "motivo": "Bisagra de cadera cargada: de los que más presión mete en la ingle."
+    },
     "calienta": true,
     "calientaTxt": "1-2 series de aproximación al 50-60% antes de las efectivas.",
     "pasos": [
@@ -966,6 +1051,11 @@ export const DAYS = [
      "prioridad": "principal",
      "fatiga": "alta",
      "etiquetas": [],
+     "hernia": {
+      "estado": "no_apto",
+      "etiqueta": "No apto",
+      "motivo": "Bisagra de cadera cargada; evítalo hasta operarte."
+     },
      "calienta": true,
      "calientaTxt": "1-2 series de aproximación al 50-60% antes de las efectivas.",
      "pasos": [
@@ -1022,6 +1112,11 @@ export const DAYS = [
     "prioridad": "principal",
     "fatiga": "alta",
     "etiquetas": [],
+    "hernia": {
+     "estado": "precaucion",
+     "etiqueta": "Apto con precaución",
+     "motivo": "Carga moderada y estabilización; controla la respiración."
+    },
     "calienta": true,
     "calientaTxt": "1-2 series de aproximación al 50-60% antes de las efectivas.",
     "pasos": [
@@ -1077,6 +1172,11 @@ export const DAYS = [
      "prioridad": "principal",
      "fatiga": "alta",
      "etiquetas": [],
+     "hernia": {
+      "estado": "precaucion",
+      "etiqueta": "Apto con precaución",
+      "motivo": "Carga moderada; exhala en el esfuerzo."
+     },
      "calienta": true,
      "calientaTxt": "1-2 series de aproximación al 50-60% antes de las efectivas.",
      "pasos": [
@@ -1130,6 +1230,11 @@ export const DAYS = [
     "prioridad": "principal",
     "fatiga": "media",
     "etiquetas": [],
+    "hernia": {
+     "estado": "precaucion",
+     "etiqueta": "Apto con precaución",
+     "motivo": "El peso cae sobre la zona pélvica; ve con cuidado."
+    },
     "calienta": true,
     "calientaTxt": "1-2 series de aproximación al 50-60% antes de las efectivas.",
     "pasos": [
@@ -1181,6 +1286,11 @@ export const DAYS = [
      "prioridad": "principal",
      "fatiga": "media",
      "etiquetas": [],
+     "hernia": {
+      "estado": "precaucion",
+      "etiqueta": "Apto con precaución",
+      "motivo": "El peso cae sobre la zona pélvica; ve con cuidado."
+     },
      "calienta": true,
      "calientaTxt": "1-2 series de aproximación al 50-60% antes de las efectivas.",
      "pasos": [
@@ -1229,6 +1339,11 @@ export const DAYS = [
     "prioridad": "accesorio",
     "fatiga": "baja",
     "etiquetas": [],
+    "hernia": {
+     "estado": "apto",
+     "etiqueta": "Apto hernia",
+     "motivo": "Bajo riesgo; sin apnea."
+    },
     "calienta": false,
     "calientaTxt": "Opcional: 1 serie ligera para notar el músculo.",
     "pasos": [
@@ -1279,6 +1394,11 @@ export const DAYS = [
      "prioridad": "accesorio",
      "fatiga": "baja",
      "etiquetas": [],
+     "hernia": {
+      "estado": "apto",
+      "etiqueta": "Apto hernia",
+      "motivo": "Bajo riesgo."
+     },
      "calienta": false,
      "calientaTxt": "Opcional: 1 serie ligera para notar el músculo.",
      "pasos": [
@@ -1327,6 +1447,11 @@ export const DAYS = [
     "prioridad": "accesorio",
     "fatiga": "baja",
     "etiquetas": [],
+    "hernia": {
+     "estado": "precaucion",
+     "etiqueta": "Apto con precaución",
+     "motivo": "Tensión abdominal isométrica; para si notas presión en la ingle."
+    },
     "calienta": false,
     "calientaTxt": "No necesarias.",
     "pasos": [
@@ -1373,6 +1498,11 @@ export const DAYS = [
      "prioridad": "accesorio",
      "fatiga": "baja",
      "etiquetas": [],
+     "hernia": {
+      "estado": "apto",
+      "etiqueta": "Apto hernia",
+      "motivo": "Core de baja presión con lumbar neutra; suele tolerarse bien."
+     },
      "calienta": false,
      "calientaTxt": "No necesarias.",
      "pasos": [
@@ -1437,6 +1567,11 @@ export const DAYS = [
     "prioridad": "principal",
     "fatiga": "media",
     "etiquetas": [],
+    "hernia": {
+     "estado": "apto",
+     "etiqueta": "Apto hernia",
+     "motivo": "Tumbado inclinado, peso moderado."
+    },
     "calienta": true,
     "calientaTxt": "1-2 series de aproximación al 50-60% antes de las efectivas.",
     "pasos": [
@@ -1491,6 +1626,11 @@ export const DAYS = [
      "prioridad": "principal",
      "fatiga": "media",
      "etiquetas": [],
+     "hernia": {
+      "estado": "apto",
+      "etiqueta": "Apto hernia",
+      "motivo": "Peso corporal; core firme sin pujar."
+     },
      "calienta": true,
      "calientaTxt": "1-2 series de aproximación al 50-60% antes de las efectivas.",
      "pasos": [
@@ -1553,6 +1693,11 @@ export const DAYS = [
     "prioridad": "principal",
     "fatiga": "media",
     "etiquetas": [],
+    "hernia": {
+     "estado": "apto",
+     "etiqueta": "Apto hernia",
+     "motivo": "Pecho apoyado: muy estable y de baja presión."
+    },
     "calienta": true,
     "calientaTxt": "1-2 series de aproximación al 50-60% antes de las efectivas.",
     "pasos": [
@@ -1609,6 +1754,11 @@ export const DAYS = [
      "prioridad": "principal",
      "fatiga": "media",
      "etiquetas": [],
+     "hernia": {
+      "estado": "apto",
+      "etiqueta": "Apto hernia",
+      "motivo": "Apoyado en el banco, tronco neutro; baja presión."
+     },
      "calienta": true,
      "calientaTxt": "1-2 series de aproximación al 50-60% antes de las efectivas.",
      "pasos": [
@@ -1657,6 +1807,11 @@ export const DAYS = [
     "prioridad": "accesorio",
     "fatiga": "baja",
     "etiquetas": [],
+    "hernia": {
+     "estado": "apto",
+     "etiqueta": "Apto hernia",
+     "motivo": "De pie y ligero; bajo riesgo."
+    },
     "calienta": false,
     "calientaTxt": "Opcional: 1 serie ligera para notar el músculo.",
     "pasos": [
@@ -1703,6 +1858,11 @@ export const DAYS = [
      "prioridad": "accesorio",
      "fatiga": "baja",
      "etiquetas": [],
+     "hernia": {
+      "estado": "apto",
+      "etiqueta": "Apto hernia",
+      "motivo": "Ligero con banda; bajo riesgo."
+     },
      "calienta": false,
      "calientaTxt": "Opcional: 1 serie ligera para notar el músculo.",
      "pasos": [
@@ -1762,6 +1922,11 @@ export const DAYS = [
     "prioridad": "accesorio",
     "fatiga": "baja",
     "etiquetas": [],
+    "hernia": {
+     "estado": "apto",
+     "etiqueta": "Apto hernia",
+     "motivo": "Tumbado; peso moderado y controlado."
+    },
     "calienta": false,
     "calientaTxt": "Opcional: 1 serie ligera para notar el músculo.",
     "pasos": [
@@ -1814,6 +1979,11 @@ export const DAYS = [
      "prioridad": "accesorio",
      "fatiga": "baja",
      "etiquetas": [],
+     "hernia": {
+      "estado": "apto",
+      "etiqueta": "Apto hernia",
+      "motivo": "Tumbado; rango limitado y bajo riesgo."
+     },
      "calienta": false,
      "calientaTxt": "Opcional: 1 serie ligera para notar el músculo.",
      "pasos": [
@@ -1868,6 +2038,11 @@ export const DAYS = [
     "prioridad": "accesorio",
     "fatiga": "baja",
     "etiquetas": [],
+    "hernia": {
+     "estado": "apto",
+     "etiqueta": "Apto hernia",
+     "motivo": "Aislamiento; sin balanceo."
+    },
     "calienta": false,
     "calientaTxt": "Opcional: 1 serie ligera para notar el músculo.",
     "pasos": [
@@ -1919,6 +2094,11 @@ export const DAYS = [
      "prioridad": "accesorio",
      "fatiga": "baja",
      "etiquetas": [],
+     "hernia": {
+      "estado": "apto",
+      "etiqueta": "Apto hernia",
+      "motivo": "Aislamiento; bajo riesgo."
+     },
      "calienta": false,
      "calientaTxt": "Opcional: 1 serie ligera para notar el músculo.",
      "pasos": [
@@ -1974,6 +2154,11 @@ export const DAYS = [
     "prioridad": "principal",
     "fatiga": "media",
     "etiquetas": [],
+    "hernia": {
+     "estado": "apto",
+     "etiqueta": "Apto hernia",
+     "motivo": "Tumbado en el suelo; bajo riesgo."
+    },
     "calienta": true,
     "calientaTxt": "1-2 series de aproximación al 50-60% antes de las efectivas.",
     "pasos": [
@@ -2028,6 +2213,11 @@ export const DAYS = [
      "prioridad": "principal",
      "fatiga": "media",
      "etiquetas": [],
+     "hernia": {
+      "estado": "apto",
+      "etiqueta": "Apto hernia",
+      "motivo": "Tríceps con peso corporal; bajo riesgo."
+     },
      "calienta": true,
      "calientaTxt": "1-2 series de aproximación al 50-60% antes de las efectivas.",
      "pasos": [
@@ -2095,6 +2285,11 @@ export const DAYS = [
     "prioridad": "principal",
     "fatiga": "alta",
     "etiquetas": [],
+    "hernia": {
+     "estado": "precaucion",
+     "etiqueta": "Apto con precaución",
+     "motivo": "Carga moderada; exhala en el esfuerzo."
+    },
     "calienta": true,
     "calientaTxt": "1-2 series de aproximación al 50-60% antes de las efectivas.",
     "pasos": [
@@ -2149,6 +2344,11 @@ export const DAYS = [
      "prioridad": "principal",
      "fatiga": "alta",
      "etiquetas": [],
+     "hernia": {
+      "estado": "precaucion",
+      "etiqueta": "Apto con precaución",
+      "motivo": "Carga moderada; controla la respiración."
+     },
      "calienta": true,
      "calientaTxt": "1-2 series de aproximación al 50-60% antes de las efectivas.",
      "pasos": [
@@ -2204,6 +2404,11 @@ export const DAYS = [
     "prioridad": "principal",
     "fatiga": "alta",
     "etiquetas": [],
+    "hernia": {
+     "estado": "precaucion",
+     "etiqueta": "Apto con precaución",
+     "motivo": "Bisagra de cadera pero con menos carga; exhala y para si notas tirón en la ingle."
+    },
     "calienta": true,
     "calientaTxt": "1-2 series de aproximación al 50-60% antes de las efectivas.",
     "pasos": [
@@ -2259,6 +2464,11 @@ export const DAYS = [
      "prioridad": "principal",
      "fatiga": "alta",
      "etiquetas": [],
+     "hernia": {
+      "estado": "no_apto",
+      "etiqueta": "No apto",
+      "motivo": "Bisagra de cadera cargada: alta presión en la ingle."
+     },
      "calienta": true,
      "calientaTxt": "1-2 series de aproximación al 50-60% antes de las efectivas.",
      "pasos": [
@@ -2321,6 +2531,11 @@ export const DAYS = [
     "prioridad": "principal",
     "fatiga": "alta",
     "etiquetas": [],
+    "hernia": {
+     "estado": "precaucion",
+     "etiqueta": "Apto con precaución",
+     "motivo": "Carga axial; el tempo lento ayuda a respirar, no aguantes el aire."
+    },
     "calienta": true,
     "calientaTxt": "1-2 series de aproximación al 50-60% antes de las efectivas.",
     "pasos": [
@@ -2374,6 +2589,11 @@ export const DAYS = [
      "prioridad": "principal",
      "fatiga": "alta",
      "etiquetas": [],
+     "hernia": {
+      "estado": "precaucion",
+      "etiqueta": "Apto con precaución",
+      "motivo": "Carga axial con tempo lento; respira, no aguantes el aire."
+     },
      "calienta": true,
      "calientaTxt": "1-2 series de aproximación al 50-60% antes de las efectivas.",
      "pasos": [
@@ -2432,6 +2652,11 @@ export const DAYS = [
     "prioridad": "principal",
     "fatiga": "alta",
     "etiquetas": [],
+    "hernia": {
+     "estado": "precaucion",
+     "etiqueta": "Apto con precaución",
+     "motivo": "Carga moderada y estabilización; controla la respiración."
+    },
     "calienta": true,
     "calientaTxt": "1-2 series de aproximación al 50-60% antes de las efectivas.",
     "pasos": [
@@ -2487,6 +2712,11 @@ export const DAYS = [
      "prioridad": "principal",
      "fatiga": "alta",
      "etiquetas": [],
+     "hernia": {
+      "estado": "precaucion",
+      "etiqueta": "Apto con precaución",
+      "motivo": "Carga moderada y estabilización; controla la respiración."
+     },
      "calienta": true,
      "calientaTxt": "1-2 series de aproximación al 50-60% antes de las efectivas.",
      "pasos": [
@@ -2534,6 +2764,11 @@ export const DAYS = [
     "prioridad": "accesorio",
     "fatiga": "baja",
     "etiquetas": [],
+    "hernia": {
+     "estado": "apto",
+     "etiqueta": "Apto hernia",
+     "motivo": "Sentado; muy bajo riesgo."
+    },
     "calienta": false,
     "calientaTxt": "Opcional: 1 serie ligera para notar el músculo.",
     "pasos": [
@@ -2584,6 +2819,11 @@ export const DAYS = [
      "prioridad": "accesorio",
      "fatiga": "baja",
      "etiquetas": [],
+     "hernia": {
+      "estado": "apto",
+      "etiqueta": "Apto hernia",
+      "motivo": "Bajo riesgo."
+     },
      "calienta": false,
      "calientaTxt": "Opcional: 1 serie ligera para notar el músculo.",
      "pasos": [
@@ -2631,6 +2871,11 @@ export const DAYS = [
     "prioridad": "accesorio",
     "fatiga": "baja",
     "etiquetas": [],
+    "hernia": {
+     "estado": "no_apto",
+     "etiqueta": "No apto",
+     "motivo": "Core bajo con piernas rectas: dispara la presión en la ingle."
+    },
     "calienta": false,
     "calientaTxt": "No necesarias.",
     "pasos": [
@@ -2681,6 +2926,11 @@ export const DAYS = [
      "prioridad": "accesorio",
      "fatiga": "baja",
      "etiquetas": [],
+     "hernia": {
+      "estado": "no_apto",
+      "etiqueta": "No apto",
+      "motivo": "Core bajo de alta presión; evítalo hasta operarte."
+     },
      "calienta": false,
      "calientaTxt": "No necesarias.",
      "pasos": [

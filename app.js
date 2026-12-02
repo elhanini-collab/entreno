@@ -880,6 +880,35 @@ function exHistoryAsc(exId) {
     .map((s) => ({ date: s.date, e: s.entries[exId] }))
     .sort((a, b) => (a.date < b.date ? -1 : 1));
 }
+
+// mini-gráfico (sparkline) de la evolución del peso de trabajo de un ejercicio
+function miniWeightChart(exId) {
+  const ex = EXERCISE_INDEX[exId];
+  if (ex && ex.unit === "seg") return "";               // ejercicios por tiempo no llevan peso
+  const hist = exHistoryAsc(exId).map((h) => workWeight(h.e)).filter((w) => w != null);
+  if (hist.length < 2) return "";                        // aún sin suficientes registros
+  const W = 300, H = 72, padX = 12, padTop = 18, padBot = 12;
+  const min = Math.min(...hist), max = Math.max(...hist), span = (max - min) || 1;
+  const x = (i) => padX + (i / (hist.length - 1)) * (W - 2 * padX);
+  const y = (w) => padTop + (1 - (w - min) / span) * (H - padTop - padBot);
+  const line = hist.map((w, i) => `${i ? "L" : "M"}${x(i).toFixed(1)},${y(w).toFixed(1)}`).join(" ");
+  const area = `M${x(0).toFixed(1)},${(H - padBot).toFixed(1)} ` +
+    hist.map((w, i) => `L${x(i).toFixed(1)},${y(w).toFixed(1)}`).join(" ") +
+    ` L${x(hist.length - 1).toFixed(1)},${(H - padBot).toFixed(1)} Z`;
+  const dots = hist.map((w, i) => `<circle cx="${x(i).toFixed(1)}" cy="${y(w).toFixed(1)}" r="${i === hist.length - 1 ? 3.5 : 2}" fill="var(--accent)"/>`).join("");
+  const first = hist[0], last = hist[hist.length - 1], d = last - first;
+  const dLabel = d > 0 ? `↑ +${+d.toFixed(1)} kg` : (d < 0 ? `↓ ${+d.toFixed(1)} kg` : "= igual");
+  return `
+    <div class="wchart">
+      <div class="wchart-head"><span>Progreso de peso · ${hist.length} sesiones</span><b class="${d >= 0 ? "up" : "down"}">${dLabel}</b></div>
+      <svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" class="wchart-svg" aria-hidden="true">
+        <path d="${area}" fill="var(--accent)" opacity="0.12"/>
+        <path d="${line}" fill="none" stroke="var(--accent)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+        ${dots}
+      </svg>
+      <div class="wchart-foot"><span>${first} kg</span><span>${last} kg</span></div>
+    </div>`;
+}
 function motivationPool() {
   const pool = [], S = state.sessions;
   if (!S.length) return pool;
@@ -1327,6 +1356,11 @@ function renderStep(day) {
     </div>`;
   const fatigaOverlay = ex.fatiga ? `<span class="tag fat-${esc(ex.fatiga)} fat-overlay">Fatiga ${esc(ex.fatiga)}</span>` : "";
   const tempoOverlay = (ex.tempo && tempoLabeled(ex.tempo) !== "—") ? `<div class="tempo-overlay">Tempo ${tempoLabeled(ex.tempo)}</div>` : "";
+  const hernia = ex.hernia ? `
+    <div class="hernia hernia-${esc(ex.hernia.estado)}">
+      <div class="hernia-top"><span class="hernia-ico">${ex.hernia.estado === "no_apto" ? "⛔" : ex.hernia.estado === "precaucion" ? "⚠️" : "✅"}</span><b>${esc(ex.hernia.etiqueta || "")}</b></div>
+      ${ex.hernia.motivo ? `<div class="hernia-why">${esc(ex.hernia.motivo)}</div>` : ""}
+    </div>` : "";
 
   // foto/demostración: imagen del ejercicio o de su variante (Free Exercise DB / GIF)
   const demoImgs = exerciseImages(ex.id, ex.isVariant);
@@ -1370,6 +1404,8 @@ function renderStep(day) {
 
         ${photoHtml}
 
+        ${hernia}
+
         ${bigWeight}
 
         <div class="reps-lbl">${ex.unit === "seg" ? "Segundos por serie" : "Peso y reps por serie (" + range + ")"}</div>
@@ -1379,6 +1415,8 @@ function renderStep(day) {
           ${i > 0 ? `<button class="btn btn-ghost" id="prev">Anterior</button>` : `<span></span>`}
           <button class="btn btn-primary" id="next">${i === total - 1 ? "Hecho · Resumen" : "Hecho · Siguiente"}</button>
         </div>
+
+        ${miniWeightChart(ex.id)}
 
         ${ex.calienta ? `<div class="warmup">${I.clock} ${esc(ex.calientaTxt || "Haz 1-2 series de aproximación antes de las efectivas.")}</div>` : ""}
 

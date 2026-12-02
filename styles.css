@@ -1001,3 +1001,26 @@ a { color: inherit; }
 
 /* Next arriba: separar un poco del grid */
 .exercise .step-nav { margin-top: 16px; }
+
+/* ====== Mini-gráfico de peso en la pantalla de ejercicio ====== */
+.wchart { margin-top: 16px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--r-md); padding: 10px 12px 8px; }
+.wchart-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 4px; }
+.wchart-head span { font-family: var(--mono); font-size: 11px; letter-spacing: 0.04em; text-transform: uppercase; color: var(--muted); }
+.wchart-head b { font-family: var(--mono); font-size: 13px; font-weight: 700; }
+.wchart-head b.up { color: var(--ok); }
+.wchart-head b.down { color: #e87b7b; }
+.wchart-svg { display: block; width: 100%; height: 72px; }
+.wchart-foot { display: flex; justify-content: space-between; margin-top: 2px; font-family: var(--mono); font-size: 10px; color: var(--faint); }
+
+/* ====== Aptitud para hernia (por ejercicio) ====== */
+.hernia { margin-top: 14px; border-radius: var(--r-md); padding: 10px 12px; border: 1px solid var(--line); }
+.hernia-top { display: flex; align-items: center; gap: 8px; }
+.hernia-top b { font-family: var(--display); font-weight: 800; font-size: 14px; letter-spacing: .01em; }
+.hernia-ico { font-size: 15px; line-height: 1; }
+.hernia-why { margin-top: 4px; font-size: 13px; line-height: 1.35; color: var(--muted); }
+.hernia-apto { background: rgba(111,194,138,0.10); border-color: rgba(111,194,138,0.35); }
+.hernia-apto .hernia-top b { color: var(--ok); }
+.hernia-precaucion { background: rgba(245,166,35,0.10); border-color: rgba(245,166,35,0.40); }
+.hernia-precaucion .hernia-top b { color: var(--accent); }
+.hernia-no_apto { background: rgba(230,120,120,0.12); border-color: rgba(230,120,120,0.45); }
+.hernia-no_apto .hernia-top b { color: #e87b7b; }
